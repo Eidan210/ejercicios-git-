@@ -1,0 +1,80 @@
+# Lista de tareas — del script a los módulos, rama a rama
+
+Ejercicio de **Git** sobre un programa de consola en **Python** que gestiona una lista de tareas. El mismo código evoluciona en tres etapas, cada una en su propia rama: un **script único** (`main`), una versión con **funciones** (`funciones`) y una versión separada en **módulos** (`modulos`). El código base original está en [`ejercicio-git`](https://github.com/Eidan210/ejercicio-git).
+
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3_ramas-F05032?style=flat-square&logo=git&logoColor=white)
+![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-2E7D32?style=flat-square)
+![Último commit](https://img.shields.io/github/last-commit/Eidan210/ejercicios-git-?style=flat-square&label=último%20commit)
+
+![Ejecución de la versión modular en la terminal](docs/modulos.webp)
+
+## El problema
+
+Un script que lo hace todo dentro de un solo bucle funciona, pero es difícil de leer, probar y mantener. El ejercicio consistía en refactorizarlo paso a paso sin perder la versión anterior, usando **ramas** para aislar cada etapa y practicar `branch`, `switch` y `pull`.
+
+## Tecnologías
+
+| Tecnología | Para qué se usa |
+| :--- | :--- |
+| **Python 3** | Menú de consola, listas, funciones y módulos con `import`. |
+| **Git y GitHub** | Una rama por etapa del refactor, y `git pull` para traer cambios del remoto. |
+
+## Funciones clave
+
+- **Menú de 4 opciones:** agregar, editar, eliminar y salir.
+- **Agregar** tareas con mayúscula inicial y preguntar si se quiere añadir otra.
+- **Editar** una tarea buscándola por su texto (en `modulos`, con mensaje de confirmación).
+- **Eliminar** comprobando antes que la tarea existe (en `modulos`, con opción de eliminar otra).
+
+### Las tres etapas
+
+| Rama | Archivos | Qué cambia |
+| :--- | :--- | :--- |
+| `main` | `codigo_base.py` | Todo en un único bucle `while`. Incluye la nota de `git pull`. |
+| `funciones` | `funciones_git.py` | Cada operación pasa a su función (`agregar_tarea`, `editar_tarea`, `eliminar_tarea`, `menu`). |
+| `modulos` | `Modulos_git.py`, `agregar.py`, `editar.py`, `eliminar.py` | Un módulo por operación y un punto de entrada con `if __name__ == "__main__"`. |
+
+## Evidencias
+
+La captura de arriba es una ejecución real de la rama `modulos`: agrega, edita y elimina una tarea.
+
+Historial real del repositorio:
+
+```mermaid
+gitGraph
+    commit id: "código base (tipo test)"
+    branch funciones
+    commit id: "funciones separadas"
+    branch modulos
+    commit id: "un módulo por operación"
+    checkout main
+    commit id: "nota de git pull"
+```
+
+## Instalación y uso
+
+Requiere Python 3:
+
+```bash
+git clone https://github.com/Eidan210/ejercicios-git-.git
+cd ejercicios-git-
+python codigo_base.py            # etapa 1 (main)
+
+git switch funciones
+python funciones_git.py          # etapa 2
+
+git switch modulos
+python Modulos_git.py            # etapa 3
+```
+
+## Aprendizajes
+
+- **Usar ramas para versionar etapas** de un refactor y poder volver a cualquiera de ellas.
+- **Refactorizar paso a paso:** de un bucle monolítico a funciones y de ahí a módulos con responsabilidades separadas.
+- **Organizar un paquete de Python:** imports entre módulos y punto de entrada con `__main__`.
+- **Pendiente para la próxima iteración:** validar que la opción sea un número entre 1 y 4 (la condición actual usa `and` y nunca se cumple) y evitar el `ValueError` al editar una tarea que no existe.
+
+---
+
+Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
