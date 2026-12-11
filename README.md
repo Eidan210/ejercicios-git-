@@ -1,11 +1,32 @@
-# Lista de tareas — del script a los módulos, rama a rama
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Lista de tareas, rama a rama" width="100%"/>
+</a>
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3-B23C17?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3_ramas-B23C17?style=for-the-badge&logo=git&logoColor=white)
+![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-B23C17?style=for-the-badge)
+
+**El mismo programa en tres etapas, cada una en su rama.**<br/>
+Script único, funciones y módulos.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Ejercicio de **Git** sobre un programa de consola en **Python** que gestiona una lista de tareas. El mismo código evoluciona en tres etapas, cada una en su propia rama: un **script único** (`main`), una versión con **funciones** (`funciones`) y una versión separada en **módulos** (`modulos`). El código base original está en [`ejercicio-git`](https://github.com/Eidan210/ejercicio-git).
-
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-3_ramas-F05032?style=flat-square&logo=git&logoColor=white)
-![Sin dependencias](https://img.shields.io/badge/dependencias-ninguna-2E7D32?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/ejercicios-git-?style=flat-square&label=último%20commit)
 
 ![Ejecución de la versión modular en la terminal](docs/modulos.webp)
 
@@ -75,6 +96,7 @@ python Modulos_git.py            # etapa 3
 - **Organizar un paquete de Python:** imports entre módulos y punto de entrada con `__main__`.
 - **Pendiente para la próxima iteración:** validar que la opción sea un número entre 1 y 4 (la condición actual usa `and` y nunca se cumple) y evitar el `ValueError` al editar una tarea que no existe.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
