@@ -30,6 +30,8 @@ Ejercicio de **Git** sobre un programa de consola en **Python** que gestiona una
 
 ![Ejecución de la versión modular en la terminal](docs/modulos.webp)
 
+<img src="docs/assets/flow.svg" alt="Ramas main, funciones y modulos" width="100%"/>
+
 ## El problema
 
 Un script que lo hace todo dentro de un solo bucle funciona, pero es difícil de leer, probar y mantener. El ejercicio consistía en refactorizarlo paso a paso sin perder la versión anterior, usando **ramas** para aislar cada etapa y practicar `branch`, `switch` y `pull`.
@@ -43,10 +45,17 @@ Un script que lo hace todo dentro de un solo bucle funciona, pero es difícil de
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Menú, agregar, editar y eliminar tareas" width="100%"/>
+
+<details>
+<summary><b>Ver el detalle</b></summary>
+
 - **Menú de 4 opciones:** agregar, editar, eliminar y salir.
 - **Agregar** tareas con mayúscula inicial y preguntar si se quiere añadir otra.
 - **Editar** una tarea buscándola por su texto (en `modulos`, con mensaje de confirmación).
 - **Eliminar** comprobando antes que la tarea existe (en `modulos`, con opción de eliminar otra).
+
+</details>
 
 ### Las tres etapas
 
